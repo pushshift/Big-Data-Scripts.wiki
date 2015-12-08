@@ -1,9 +1,9 @@
 ##Data Locations
 
-###Monthly Reddit Comment Data
+####Monthly Reddit Comment Data
 
 http://pan.whatbox.ca:36975/reddit/comments/monthly/
 
-###Monthly Reddit Submission Data
+####Monthly Reddit Submission Data
 
 http://pan.whatbox.ca:36975/reddit/submissions/
