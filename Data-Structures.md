@@ -25,3 +25,48 @@
     <b>"ups"</b>: 5
 }
 </pre>
+
+####Reddit Submission JSON Object
+<pre>
+{
+    <b>"archived"</b>: true,
+    <b>"author"</b>: "[deleted]",
+    <b>"author_flair_css_class"</b>: null,
+    <b>"author_flair_text"</b>: null,
+    <b>"created"</b>: 1420070401,
+    <b>"created_utc"</b>: "1420070401",
+    <b>"distinguished"</b>: null,
+    <b>"domain"</b>: "self.femalefashionadvice",
+    <b>"downs"</b>: 0,
+    <b>"edited"</b>: false,
+    <b>"from"</b>: null,
+    <b>"from_id"</b>: null,
+    <b>"from_kind"</b>: null,
+    <b>"gilded"</b>: 0,
+    <b>"hide_score"</b>: false,
+    <b>"id"</b>: "2qys78",
+    <b>"is_self"</b>: true,
+    <b>"link_flair_css_class"</b>: null,
+    <b>"link_flair_text"</b>: null,
+    <b>"media"</b>: null,
+    <b>"media_embed"</b>: {},
+    <b>"name"</b>: "t3_2qys78",
+    <b>"num_comments"</b>: 1,
+    <b>"over_18"</b>: false,
+    <b>"permalink"</b>: "/r/femalefashionadvice/comments/2qys78/is_there_a_term_for_this_kind_of_sweater_and_do/",
+    <b>"quarantine"</b>: false,
+    <b>"retrieved_on"</b>: 1440991525,
+    <b>"saved"</b>: false,
+    <b>"score"</b>: 1,
+    <b>"secure_media"</b>: null,
+    <b>"secure_media_embed"</b>: {},
+    <b>"selftext"</b>: "",
+    <b>"stickied"</b>: false,
+    <b>"subreddit"</b>: "femalefashionadvice",
+    <b>"subreddit_id"</b>: "t5_2s8o5",
+    <b>"thumbnail"</b>: "default",
+    <b>"title"</b>: "Is there a term for this kind of sweater? And do you know any similar?",
+    <b>"ups"</b>: 1,
+    <b>"url"</b>: "http://www.reddit.com/r/femalefashionadvice/comments/2qys78/is_there_a_term_for_this_kind_of_sweater_and_do/"
+}
+</pre>
