@@ -1,5 +1,5 @@
 #### Reddit Comment JSON Object
-
+```
 {
     "archived": false,
     "author": "Sennon",
@@ -24,3 +24,4 @@
     "subreddit_id": "t5_2zldd",
     "ups": 2
 }
+```
