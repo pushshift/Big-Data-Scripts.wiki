@@ -19,3 +19,8 @@ Now you can do:
 *Sort these authors by number of times they have made a comment*
 
     bzip2 -cd sample.bz2 | perl -MCpanel::JSON::XS -lne 'print decode_json($_)->{author}' | sort | uniq -c | sort -n
+
+*Rank Subreddits from JSON objects without using JSON module*
+
+    bzip2 -cd sample.bz2 | perl -lne 'print /"subreddit":"(.*?)"/' | sort | uniq -c | sort -n
+
